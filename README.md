@@ -1,7 +1,5 @@
 # Car Origin vs. Price, Reliability and Fuel Efficiency
 
-Group project for DSCI 1411 (Fundamentals of Data Science I), The American University in Cairo, Fall 2026.
-
 **Question:** Is a car's country of origin associated with its price, reliability and fuel efficiency?
 
 **Data:** Consumer Reports, April 1990: 117 car models (`cu.summary` from the R package rpart).
