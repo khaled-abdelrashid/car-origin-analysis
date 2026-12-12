@@ -14,5 +14,3 @@ Group project for DSCI 1411 (Fundamentals of Data Science I), The American Unive
 - Price and fuel economy were negatively correlated (r = -0.65)
 
 **Run it:** open `cars_analysis.R` in RStudio, keep `cu.summary.csv` in the same folder, and run the script.
-
-**Team:** Abdullah bin Kahail, Ahmed Alsaqa, Hamza Hamza, Hazem Ibrahim, Khaled Abdelrashid
